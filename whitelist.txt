@@ -9,5 +9,5 @@ tv.aiseet.atianqi.com
 vv.play.aiseet.atianqi.com
 
 # ByteDance
-+.zijieapi.com
-+.bytedance.com
+# +.zijieapi.com
+# +.bytedance.com
